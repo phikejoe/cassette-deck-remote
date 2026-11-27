@@ -12,6 +12,9 @@ v1.3 には機種切替はありません。同じ赤外線コードを送信し
 | **TC-K222ESG** | 索尼列 RM-J701 为选配，App 待实测 / Sony lists RM-J701 as optional; app untested / ソニー資料では RM-J701 は別売・アプリ未検証 | [Sony service manual, p. 1](https://www.manualslib.com/manual/4048947/Sony-Tc-K222esg.html) |
 | **TC-K850ES** | 索尼列 RM-J701 为选配，App 待实测 / Sony lists RM-J701 as optional; app untested / ソニー資料では RM-J701 は別売・アプリ未検証 | [Sony operating instructions, p. 47](https://www.manualslib.es/manual/966676/Sony-Tc-K850Es.html?page=47) |
 | **TC-K333ESA** | 索尼附件表列 RM-J701，是否随附视地区而异，App 待实测 / Sony lists RM-J701 in the accessories list; inclusion varies by region; app untested / ソニーの付属品表に RM-J701 を記載・地域によって同梱の有無が異なる・アプリ未検証 | [Sony service manual, p. 64](https://manualzz.com/doc/6408298/tc-k333esa-k990es), part 1-465-314-11 (TC-K333ESA only) |
+| **TC-KA5ES** | 索尼日本同时列 RM-J701、RM-J710，App 待实测 / Sony Japan lists both RM-J701 and RM-J710; app untested / ソニー日本の資料に RM-J701 と RM-J710 を併記・アプリ未検証 | [Sony Japan support](https://support.sony.jp/electronics/support/audio-video-audio-components/tc-ka5es) |
+| **TC-KA7ES** | 索尼日本同时列 RM-J701、RM-J710，App 待实测 / Sony Japan lists both RM-J701 and RM-J710; app untested / ソニー日本の資料に RM-J701 と RM-J710 を併記・アプリ未検証 | [Sony Japan support](https://support.sony.jp/electronics/support/audio-video-audio-components/tc-ka7es) |
+| **TC-K750ES** | AEP 版说明书列 RM-J701 为选配，App 待实测 / AEP operating instructions list RM-J701 as optional; app untested / AEP 版取扱説明書では RM-J701 は別売・アプリ未検証 | [Sony AEP operating instructions, p. 46](https://www.manualslib.es/manual/872247/Sony-Tc-K750Es.html?page=46) |
 | **TC-K710S** | 爱好者资料列为候选，App 待实测 / Community-documented candidate; app untested / ユーザー資料による候補・アプリ未検証 | [Japanese comparison of the actual remotes](https://a-nkmr.com/archives/4804) |
 
 先测试播放、停止、快进、快退，只在空白磁带上试录音。不同型号的开仓、监听、计数、显示可能有差异。不把双卡座、其他厂牌或 CD 联动当作已支持。  
