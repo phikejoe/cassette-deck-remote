@@ -15,6 +15,9 @@ v1.3 には機種切替はありません。同じ赤外線コードを送信し
 | **TC-KA5ES** | 索尼日本同时列 RM-J701、RM-J710，App 待实测 / Sony Japan lists both RM-J701 and RM-J710; app untested / ソニー日本の資料に RM-J701 と RM-J710 を併記・アプリ未検証 | [Sony Japan support](https://support.sony.jp/electronics/support/audio-video-audio-components/tc-ka5es) |
 | **TC-KA7ES** | 索尼日本同时列 RM-J701、RM-J710，App 待实测 / Sony Japan lists both RM-J701 and RM-J710; app untested / ソニー日本の資料に RM-J701 と RM-J710 を併記・アプリ未検証 | [Sony Japan support](https://support.sony.jp/electronics/support/audio-video-audio-components/tc-ka7es) |
 | **TC-K750ES** | AEP 版说明书列 RM-J701 为选配，App 待实测 / AEP operating instructions list RM-J701 as optional; app untested / AEP 版取扱説明書では RM-J701 は別売・アプリ未検証 | [Sony AEP operating instructions, p. 46](https://www.manualslib.es/manual/872247/Sony-Tc-K750Es.html?page=46) |
+| **TC-K615S** | 索尼说明书列 RM-J701 为选配，App 待实测 / Sony lists RM-J701 as optional; app untested / ソニー取扱説明書に RM-J701 を別売品として記載・アプリ未検証 | [Sony operating instructions, p. 17](https://manualzz.com/doc/3481789/sony-tc-k615s-stereo-cassette-deck-operating-instructions) |
+| **TC-K222ESA** | 索尼维修手册列 RM-J701，App 待实测 / Sony service manual lists RM-J701; app untested / ソニーのサービスマニュアルに RM-J701 を記載・アプリ未検証 | [Sony service manual, front-panel parts list, item 5](https://audiocircuit.dk/downloads/sony/Sony-TCK222ESA-tape-sm.pdf), part 1-465-314-11 |
+| **TC-K890ES (E)** | 索尼维修手册仅对 E 型列 RM-J701，App 待实测 / Sony service manual lists RM-J701 for the E model only; app untested / ソニーのサービスマニュアルに RM-J701 を記載（E モデルのみ）・アプリ未検証 | [Sony service manual, front-panel parts list, item 5](https://audiocircuit.dk/downloads/sony/Sony-TCK222ESA-tape-sm.pdf), part 1-465-314-11; Sony model code E |
 | **TC-K710S** | 爱好者资料列为候选，App 待实测 / Community-documented candidate; app untested / ユーザー資料による候補・アプリ未検証 | [Japanese comparison of the actual remotes](https://a-nkmr.com/archives/4804) |
 
 先测试播放、停止、快进、快退，只在空白磁带上试录音。不同型号的开仓、监听、计数、显示可能有差异。不把双卡座、其他厂牌或 CD 联动当作已支持。  
